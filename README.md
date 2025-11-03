@@ -25,8 +25,8 @@ The main trade-off is that this pattern relies on developer **convention** (alwa
 
 1.  **Clone the repository:**
     ```bash
-    git clone https://github.com/YOUR_USERNAME/your-repo-name.git
-    cd your-repo-name
+    git clone https://github.com/aliroshandev/typescript-singleton-pattern.git
+    cd typescript-singleton-pattern
     ```
 2.  **Install dependencies:**
     ```bash
