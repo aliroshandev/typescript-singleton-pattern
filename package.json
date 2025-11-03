@@ -1,0 +1,25 @@
+{
+  "name": "typescript-singleton-pattern",
+  "version": "1.0.0",
+  "description": "A clear and simple implementation of the Singleton Design Pattern in TypeScript. This pattern ensures that a class has only one instance and provides a global point of access to it.",
+  "main": "index.js",
+  "scripts": {
+    "start": "ts-node src/index.ts"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/aliroshandev/typescript-singleton-pattern.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/aliroshandev/typescript-singleton-pattern/issues"
+  },
+  "homepage": "https://github.com/aliroshandev/typescript-singleton-pattern#readme",
+  "devDependencies": {
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
